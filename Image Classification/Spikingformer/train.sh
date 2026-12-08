@@ -1,0 +1,1 @@
+python -m torch.distributed.launch --nproc_per_node=4 train.py --resume /data/L202500354/hachizhang/PAMI/spikingformer/version1/output/train/20260703-074909-vitsnn-224/checkpoint-279.pth.tar

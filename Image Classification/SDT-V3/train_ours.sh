@@ -1,0 +1,11 @@
+torchrun --standalone --nproc_per_node=4 main_finetune.py \
+  --batch_size 640 \
+  --blr 6e-4 \
+  --warmup_epochs 5 \
+  --epochs 200 \
+  --model Efficient_Spiking_Transformer_s_ours \
+  --data_path /data/L202500354/zhangdh/dataset/imagenet-1k/ImageNet-1K \
+  --output_dir outputs/sdt-v3 \
+  --log_dir outputs/sdt-v3 \
+  --model_mode ms \
+  --dist_eval
